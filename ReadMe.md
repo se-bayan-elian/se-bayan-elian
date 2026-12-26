@@ -1,115 +1,118 @@
-
-<!--horizontal divider(gradiant)-->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<!--h1 without bottom border-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h1 style="display: inline-block">Hi 👋, I'm Bayan Elian</h1></summary>
-    <summary><h2 style="display: inline-block">Experienced Nest.js | Next.js Developer | Software Engineer
-</h2></summary>
-  </ul>
-<p style="text-align: left">
-I am Bayan Elian Alreqeb, a Software Engineering graduate from the University of Palestine. With a solid foundation in software development, I am passionate about leveraging technology to create innovative and efficient solutions. I excel in analyzing complex problems, developing robust applications, and continuously expanding my technical expertise.
-
-Driven by a commitment to excellence, I have honed my skills through hands-on experience and academic projects, showcasing strong capabilities in software design and development. I am eager to contribute my knowledge and creativity to impactful projects, driving success and innovation in the tech world.
+<p align="center">
+  <a href="https://bayan-reqeb.tech"><img src="./assets/hero.svg" width="100%" alt="Bayan Alreqeb, Full Stack Engineer. Next.js, NestJS, React Native and RAG assistants." /></a>
 </p>
 
-</div>
-
-
-<!--- snake -->
-<div align="center">
-    <img  src="https://github.com/1999AZZAR/1999AZZAR/blob/readme/resources/grid-snake.svg"
-       alt="snake" /></a>
-</div>
-
-
-<!--h2 without bottom border-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">Innovation Begins with Code</h2></summary>
-  </ul>
-</div>
-
-
-<!--Intro start-->
-- 🔭 I’m currently working on  **Next js , Nest.js , express js , Postgres ,MongoDB**
-
-- ☁️ I've keen interest in cloud computing. So,I'm learning **AWS**
-
-- 📫 Feel free to reach me out **bezo2024@gmail.com**
-
-- 🏠 Don't hesitate to drop me a **👋** on Discord –  [bezo2024](https://discordapp.com/users/613419936420986896) my username!
-<!--Intro end-->
-
-
-<!--- stats & Trophy (start) -->
 <p align="center">
-  <!--- stats (start) -->
-<table align="center">
-<tr border="none">
-<td width="50%" align="center">
-  
-  <img  align="center"  src="https://github-languages-stats-seven.vercel.app/api?username=se-bayan-elian&theme=dark&show_icons=true&count_private=true" />
-  <br></br>
-  <img  title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Mark streak" src="https://github-readme-streak-stats.herokuapp.com/?user=se-bayan-elian&theme=dark&hide_border=false" /> 
-</td>
+  <a href="https://bayan-reqeb.tech"><img src="https://img.shields.io/badge/Portfolio-ff8552?style=for-the-badge&logo=safari&logoColor=1d1b18" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/bayan-reqib-20b160248"><img src="https://img.shields.io/badge/LinkedIn-1d1b18?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:bezo2024@gmail.com"><img src="https://img.shields.io/badge/Email-1d1b18?style=for-the-badge&logo=gmail&logoColor=ff8552" alt="Email" /></a>
+  <a href="https://t.me/bezo2003"><img src="https://img.shields.io/badge/Telegram-1d1b18?style=for-the-badge&logo=telegram&logoColor=ff8552" alt="Telegram" /></a>
+</p>
 
-<td width="50%" align="center">
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="32" alt="" /> Nice to meet you
 
-  <img  align="center"  src="https://github-languages-stats-seven.vercel.app/api/top-langs/?username=se-bayan-elian&theme=dark&hide_border=false&no-bg=true&no-frame=true&langs_count=10"/>
-  
-  </td>
-</tr>
+I build web platforms, APIs and mobile apps, and I stay with them after launch: live traffic, bug fixes, and the refactors that keep a codebase pleasant years later.
+
+My work so far covers education, e-commerce, AI assistants, recruiting, charity operations and point of sale, for teams in Saudi Arabia, the Gulf and the U.S. Much of it runs in **Arabic and English**, so right-to-left layouts are everyday work for me.
+
+<p align="center"><img src="./assets/terminal.svg" width="760" alt="Terminal session: 4+ years shipping to production, 20+ products in 5+ countries, 1st place at the National AI Hackathon, B.Sc. in Software Engineering from the University of Palestine." /></p>
+
+- 🔭 **Now:** front-end web and mobile developer at [Qader](https://qader.com), an education platform
+- 🤖 **Into:** RAG over company documents, self-hosted LLMs, streaming chat
+- ☁️ **Learning:** AWS
+- 💬 **Ask me about:** NestJS architecture, real-time chat, payments, Arabic/English apps
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## 🚀 Things I've shipped
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://bayan-reqeb.tech/en/projects/ijabah"><img src="./assets/ijabah.webp" width="100%" alt="Ijabah logo" /></a>
+      <h3>Ijabah</h3>
+      <p>Teams upload their PDF, Word and Excel files, ask questions in Arabic or English, and get answers with cited sources.</p>
+      <p><code>Python</code> <code>RAG</code> <code>Self-hosted LLM</code></p>
+      <p><a href="https://www.ijabah.om">Live site</a> · <a href="https://bayan-reqeb.tech/en/projects/ijabah">Case study</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://bayan-reqeb.tech/en/projects/qader-platform"><img src="./assets/qader-platform.webp" width="100%" alt="Qader home page" /></a>
+      <h3>Qader</h3>
+      <p>Learning platform with assessments, AI score analysis, and real-time group chat for study rooms.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>WebSockets</code></p>
+      <p><a href="https://qader.com">Live site</a> · <a href="https://bayan-reqeb.tech/en/projects/qader-platform">Case study</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://bayan-reqeb.tech/en/projects/msooqak"><img src="./assets/msooqak.webp" width="100%" alt="Msooqak home page" /></a>
+      <h3>Msooqak</h3>
+      <p>AI marketing for Saudi merchants. Connects to Salla and Zid stores, creates videos and posts, then runs the ad campaigns.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Salla API</code></p>
+      <p><a href="https://ilanakdhaki.com">Live site</a> · <a href="https://bayan-reqeb.tech/en/projects/msooqak">Case study</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://bayan-reqeb.tech/en/projects/ucas-help-center"><img src="./assets/ucas-help-center.webp" width="100%" alt="UCAS student services guide" /></a>
+      <h3>UCAS Student Services</h3>
+      <p>A bot that routes students' WhatsApp and Telegram requests to the right college department, plus an admin dashboard.</p>
+      <p><code>Python</code> <code>Flask</code> <code>Chatwoot</code></p>
+      <p><a href="https://help.ucas.edu.ps/guide/">Live site</a> · <a href="https://bayan-reqeb.tech/en/projects/ucas-help-center">Case study</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://bayan-reqeb.tech/en/projects/james-group"><img src="./assets/james-group.webp" width="100%" alt="James Group home page" /></a>
+      <h3>James Group</h3>
+      <p>Site for a Miami holding company, with an interactive map of how its 10 brands connect.</p>
+      <p><code>Next.js</code> <code>Tailwind CSS</code> <code>Framer Motion</code></p>
+      <p><a href="https://www.jamesgroup-usa.com/en">Live site</a> · <a href="https://bayan-reqeb.tech/en/projects/james-group">Case study</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://bayan-reqeb.tech/en/projects/empleo-match"><img src="./assets/empleo-match.webp" width="100%" alt="Empleo Match home page" /></a>
+      <h3>Empleo Match</h3>
+      <p>English and Spanish recruiting platform for South Florida, with a filterable jobs directory.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
+      <p><a href="https://empleo-match.com">Live site</a> · <a href="https://bayan-reqeb.tech/en/projects/empleo-match">Case study</a></p>
+    </td>
+  </tr>
 </table>
-<!--- stats (end) -->
 
+<p align="center"><b><a href="https://bayan-reqeb.tech/en/projects">See all projects →</a></b></p>
 
+📦 **Open source:** [Deploy NestJS + Next.js + MongoDB to an Ubuntu VPS](https://github.com/se-bayan-elian/deploy-nestjs---nextjs--mongodb), a step-by-step guide.
 
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-<!--h1 without bottom border-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">Technologies That I Know👨🏻‍💻</h2></summary>
-  </ul>
-</div>
-<!--tech stack icons-->
+## 🧰 My toolbox
+
+| | |
+|:--|:--|
+| **Frontend & mobile** | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,redux,materialui,figma" alt="Next.js, React and React Native, TypeScript, JavaScript, Tailwind CSS, Redux, Material UI, Figma" /> |
+| **Backend & AI** | <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,python,flask,graphql" alt="NestJS, Node.js, Express, Python, Flask, GraphQL" /> |
+| **Data** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma" alt="PostgreSQL, MongoDB, Redis, Prisma" /> |
+| **Shipping** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,githubactions,vercel,aws,git,postman" alt="Docker, Kubernetes, Nginx, GitHub Actions, Vercel, AWS, Git, Postman" /> |
+
+## 📈 On GitHub
+
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,aws,css,docker,postgres,express,figma,github,html,js,materialui,mongodb,nextjs,mongodb,nodejs,postman,react,redux,ts,vscode,kubernetes&perline=14" />
-  </a>
+  <img height="180" src="https://github-languages-stats-seven.vercel.app/api?username=se-bayan-elian&show_icons=true&hide_border=true&bg_color=1d1b18&title_color=ff8552&icon_color=ff8552&text_color=f3efe8&ring_color=ff8552" alt="GitHub stats" />
+  <img height="180" src="https://github-languages-stats-seven.vercel.app/api/top-langs/?username=se-bayan-elian&layout=compact&hide_border=true&bg_color=1d1b18&title_color=ff8552&text_color=f3efe8&langs_count=8" alt="Most used languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=se-bayan-elian&hide_border=true&border_radius=6&background=1d1b18&ring=ff8552&fire=ff8552&currStreakLabel=ff8552&currStreakNum=f3efe8&sideNums=f3efe8&sideLabels=f3efe8&dates=b8b1a5&stroke=4a453d" alt="GitHub contribution streak" />
 </p>
 
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-<!-- Connect with me -->
-<!--h2 without bottom border-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">Connect With Me🤝</h2></summary>
-  </ul>
-</div>
+## ☕ Let's build something
 
-<!--icons and links-->
-<p align="center">
-<a href="https://www.linkedin.com/in/bayan-elian-20b160248/" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234979284-68c11d7f-1acc-4f0c-ac78-044e1037d7b0.png" alt="linkedin" height="50" width="50" /></a>
-<a href="https://x.com/BayanElian" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234980676-61bfb021-ecc8-48f7-88e6-34c1b06c4a58.png" alt="twitter" height="50" width="50" /></a> 
-<a href="https://www.instagram.com/se_bayan_elian/" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234981169-2dd1e58f-4b7e-468c-8213-034ba62156c3.png" alt="instagram" height="50" width="50" /></a>
-<a href="https://dev.to/sebayanelian/" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234982196-562aea17-5532-4550-8c08-1c7cb994a541.png" alt="hashnode" height="50" width="50" /></a>
-<a href="https://discordapp.com/users/613419936420986896" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234982627-019fd336-6248-453c-9b05-97c13fd1d207.png" alt="discord" height="50" width="50" /></a>
-  
-</p>
+<img align="right" width="230" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="" />
 
+I'm open to full-time, contract and selected freelance work, and I reply within 24 hours.
 
-<!--profile visit count-->
-<div align="center">
-  
-[![](https://visitcount.itsvg.in/api?id=se-bayan-elian&icon=3&color=6)](https://visitcount.itsvg.in)
-  
-</div>
+- **[Book a coffee chat](https://bayan-reqeb.tech/en/contact?tab=coffee)**
+- Email **[bezo2024@gmail.com](mailto:bezo2024@gmail.com)**
+- Message me on [Telegram](https://t.me/bezo2003) or [Discord](https://discordapp.com/users/613419936420986896)
+- Find me on [X](https://x.com/BayanElian), [Instagram](https://www.instagram.com/se_bayan_elian/) and [dev.to](https://dev.to/sebayanelian)
 
-
-<!--horizontal divider(gradiant)-->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-----------------------------------------------------------------------
+<img src="https://komarev.com/ghpvc/?username=se-bayan-elian&color=ff8552&label=Profile+views" alt="Profile views" />

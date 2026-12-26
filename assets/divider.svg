@@ -1,0 +1,2 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" role="presentation"><path d="M0 12H1200" stroke="#8a8378" stroke-opacity=".45" stroke-width="2"/>
+<rect x="-90" y="10" width="90" height="4" rx="2" fill="#ff8552"><animate attributeName="x" from="-90" to="1200" dur="5s" repeatCount="indefinite"/></rect></svg>
