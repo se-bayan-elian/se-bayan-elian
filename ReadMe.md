@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://bayan-reqeb.tech"><img src="./assets/hero.svg" width="100%" alt="Bayan Alreqeb, Full Stack Engineer. Next.js, NestJS, React Native and RAG assistants." /></a>
+  <a href="https://bayan-reqeb.tech"><img src="./assets/hero.svg" width="100%" alt="Bayan Alreqeb, Forward Deployed Engineer (FDE) and Full Stack Engineer. بيان الرقب، مهندس برمجيات." /></a>
 </p>
 
 <p align="center">
@@ -11,18 +11,62 @@
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="32" alt="" /> Nice to meet you
 
-I build web platforms, APIs and mobile apps, and I stay with them after launch: live traffic, bug fixes, and the refactors that keep a codebase pleasant years later.
+That banner flips between English and Arabic because my work does too. I'm a **Forward Deployed Engineer (FDE)** and full stack engineer: I work closely with the people who'll use the product, then build and ship what they need. I build web platforms, APIs and mobile apps for teams in Saudi Arabia, the Gulf and the U.S., and I stay with them after launch.
 
-My work so far covers education, e-commerce, AI assistants, recruiting, charity operations and point of sale, for teams in Saudi Arabia, the Gulf and the U.S. Much of it runs in **Arabic and English**, so right-to-left layouts are everyday work for me.
+**So, what brings you here?** Pick one:
 
-<p align="center"><img src="./assets/terminal.svg" width="760" alt="Terminal session: 4+ years shipping to production, 20+ products in 5+ countries, 1st place at the National AI Hackathon, B.Sc. in Software Engineering from the University of Palestine." /></p>
+<details>
+<summary><b>💼 I'm hiring</b></summary>
+<br>
 
-- 🔭 **Now:** front-end web and mobile developer at [Qader](https://qader.com), an education platform
-- 🤖 **Into:** RAG over company documents, self-hosted LLMs, streaming chat
-- ☁️ **Learning:** AWS
-- 💬 **Ask me about:** NestJS architecture, real-time chat, payments, Arabic/English apps
+- **Roles:** Forward Deployed Engineer (FDE), Full Stack Engineer
+- 4+ years shipping to production, mostly **Next.js, NestJS, TypeScript and PostgreSQL**
+- Now a front-end web and mobile developer at [Qader](https://qader.com), an education platform
+- B.Sc. in Software Engineering, University of Palestine, graded Excellent
+- Open to full-time and contract work
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+**[See my experience](https://bayan-reqeb.tech/en/experience)** or **[email me](mailto:bezo2024@gmail.com)**
+
+</details>
+
+<details>
+<summary><b>💡 I have a product idea</b></summary>
+<br>
+
+1. **Discover:** we agree on goals, users and scope, and you get a plan, timeline and estimate
+2. **Design:** architecture, data model and user flows, before production code
+3. **Build:** weekly demos and a live preview link
+4. **Launch:** deployment, clean handover, and support afterwards
+
+**[Book a coffee chat](https://bayan-reqeb.tech/en/contact?tab=coffee)**
+
+</details>
+
+<details>
+<summary><b>🧑‍💻 I'm a developer</b></summary>
+<br>
+
+Take my guide to [deploying NestJS + Next.js + MongoDB on an Ubuntu VPS](https://github.com/se-bayan-elian/deploy-nestjs---nextjs--mongodb). Then come and talk to me about RAG, real-time chat, payments, or making right-to-left layouts behave. I'm learning AWS, so tips are welcome.
+
+</details>
+
+<details>
+<summary><b>🌙 أفضّل القراءة بالعربية</b></summary>
+<br>
+<div dir="rtl">
+
+أهلاً بك! أنا بيان الرقب، مهندس برمجيات و<b>Forward Deployed Engineer (FDE)</b>، أبني منصات ويب وواجهات برمجية وتطبيقات جوال باستخدام <b>Next.js</b> و<b>NestJS</b> و<b>React Native</b>.
+
+خلال أكثر من أربع سنوات عملت في التعليم والتجارة الإلكترونية والذكاء الاصطناعي والتوظيف، مع فرق في السعودية والخليج والولايات المتحدة. أهتم بالبنية النظيفة والواجهات السريعة، ومتاح حالياً لعمل جديد.
+
+<b><a href="https://bayan-reqeb.tech/ar">زر موقعي بالعربية</a></b>
+
+</div>
+</details>
+
+## 🚇 How I got here
+
+<img src="./assets/journey.svg" width="100%" alt="Metro map of my career: University of Palestine, 2020. Rabt Elkhayal, 2022. Smart Network Trading, April 2025. First place at the National AI Hackathon, 2025. Qader, since September 2025." />
 
 ## 🚀 Things I've shipped
 
@@ -81,7 +125,11 @@ My work so far covers education, e-commerce, AI assistants, recruiting, charity 
 
 📦 **Open source:** [Deploy NestJS + Next.js + MongoDB to an Ubuntu VPS](https://github.com/se-bayan-elian/deploy-nestjs---nextjs--mongodb), a step-by-step guide.
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+## 🤖 Ask my work a question
+
+I build assistants that search your documents and show their sources. Here's the idea, using mine:
+
+<img src="./assets/rag.svg" width="100%" alt="Question: can Bayan ship one product in Arabic and English? The search finds ijabah.md and answers: yes, Ijabah chats in both, with a full right-to-left layout." />
 
 ## 🧰 My toolbox
 
@@ -92,7 +140,13 @@ My work so far covers education, e-commerce, AI assistants, recruiting, charity 
 | **Data** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma" alt="PostgreSQL, MongoDB, Redis, Prisma" /> |
 | **Shipping** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,githubactions,vercel,aws,git,postman" alt="Docker, Kubernetes, Nginx, GitHub Actions, Vercel, AWS, Git, Postman" /> |
 
-## 📈 On GitHub
+## 🌃 My year as a city
+
+<img src="./assets/skyline.svg" width="100%" alt="Night skyline with one building per week of 2026, built from 6,280 GitHub contributions." />
+
+<details>
+<summary><b>📊 Show me the live numbers</b></summary>
+<br>
 
 <p align="center">
   <img height="180" src="https://github-languages-stats-seven.vercel.app/api?username=se-bayan-elian&show_icons=true&hide_border=true&bg_color=1d1b18&title_color=ff8552&icon_color=ff8552&text_color=f3efe8&ring_color=ff8552" alt="GitHub stats" />
@@ -101,6 +155,8 @@ My work so far covers education, e-commerce, AI assistants, recruiting, charity 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=se-bayan-elian&hide_border=true&border_radius=6&background=1d1b18&ring=ff8552&fire=ff8552&currStreakLabel=ff8552&currStreakNum=f3efe8&sideNums=f3efe8&sideLabels=f3efe8&dates=b8b1a5&stroke=4a453d" alt="GitHub contribution streak" />
 </p>
+
+</details>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
